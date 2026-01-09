@@ -1,1 +1,2 @@
-# Binary-Tree-Visualizer
+Binary Tree Search
+Developed a C++ console-based application to visualize binary tree construction and traversal using level-order insertion. Implemented preorder, inorder, and postorder traversals with step-by-step execution, along with recursive analysis of tree properties such as height and levels. Applied Object-Oriented Programming principles, queue-based algorithms, and Windows console APIs to enhance readability through structured layout and color-coded output.
